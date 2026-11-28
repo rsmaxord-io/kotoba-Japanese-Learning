@@ -1,14 +1,28 @@
 # Kotoba collaboration
+
 ## Ownership
-- rsmaxord-io: course content, curriculum, Japanese accuracy, assessment and learning design.
-- wakohomma-stack: UI/UX, visual design, interaction, motion, audio and responsive experience.
-Both review cross-cutting changes. GitHub Issues and PRs are the shared development record.
+
+- `rsmaxord-io` owns curriculum, Japanese accuracy, assessment, and learning design.
+- `wakohomma-stack` owns UI/UX, visual design, interaction, motion, audio, and responsive design.
+
+Both leads coordinate changes to shared files, data contracts, lesson completion, or architecture in the relevant GitHub issue before editing. GitHub Issues and PRs are the shared development record.
+
 ## Workflow
-1. Agree on scope, owner and acceptance criteria in an issue; record the branch and active agent.
-2. Fetch main; create an issue-specific branch/worktree. Keep one active editing agent per worktree. Check existing local uncommitted work before switching.
-3. Agree on shared files/interfaces before parallel editing. Preserve stable lesson IDs and local progress. No direct main pushes.
-4. Run relevant checks and open a PR linking the issue; describe changes, test results, screenshots where relevant, limitations and risks.
-5. Request the other person's review. Merge only after approval and passing applicable checks. Confirm public site behavior after any approved release.
-6. Move issue status through Backlog, Ready, In progress, Review, Done; close only after acceptance.
+
+1. Read [AGENTS.md](AGENTS.md) and the assigned issue. Record the scope, owner, branch, and active editing agent in the issue. Avoid publishing private workspace details or machine paths.
+2. In the local clone, check `git status --short --branch`, `git worktree list`, and `git log @{upstream}..HEAD` when an upstream is configured. Confirm which sessions are active. Leave existing changes and unpublished commits in place. Fetch `origin` and reuse the issue branch and its existing isolated worktree where available. If T3 manages the worktree, reuse it there. Give each concurrent editing agent a separate issue, branch, and worktree. Agents may hand off a worktree after editing stops and its owner confirms the state.
+3. Preserve the existing lessons, routes, stable lesson IDs, prerequisites, completion evidence, and browser-local progress. Keep the site free and registration-free. Confirm planned shared interface changes with the other lead before implementing them.
+4. Run relevant existing checks and manual flows. Record the commands, results, checks skipped, and limitations in the PR. Check Japanese, translations, answer keys, and progression for course changes. Check mobile, keyboard, reduced motion, and saved progress for UI changes.
+5. Push the issue branch and open a PR linking the issue. Use a plain issue link for partial work and a closing keyword only when the PR meets the issue's acceptance criteria. Resolve review conversations and obtain approval from the other collaborator before merging. Production changes go through reviewed PRs. Never push directly to `main`. Verify the public course after an approved release.
+6. Use Backlog, Ready, In Progress, In Review, and Done for project status. Mark an issue Done when its acceptance criteria are met.
+
+## IBM Bob
+
+Assign Bob a scoped implementation, debugging, or testing task in its own worktree, or ask it to review a diff without editing. For each actual contribution, record the date, issue or PR, task, commit or review reference where available, and verified outcome or limitation. Keep evidence in the issue or PR and omit credentials, private workspace details, and transcripts. Human cross-review is required for integration.
+
 ## Initial pilot
-#1 course/foundation-pilot; #2 ui/scroll-room-pilot. Start with two existing Foundation units. UI prototype must not replace the live experience without review. Shared data mapping and completion evidence are a coordination point.
+
+- [#1](https://github.com/rsmaxord-io/kotoba-Japanese-Learning/issues/1) uses `course/foundation-pilot`.
+- [#2](https://github.com/rsmaxord-io/kotoba-Japanese-Learning/issues/2) uses `ui/scroll-room-pilot`.
+
+Start with the first two existing Foundation units. Agree on the data mapping and completion evidence before connecting the isolated UI prototype to lesson content.
