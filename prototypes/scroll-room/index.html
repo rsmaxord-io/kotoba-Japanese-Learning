@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>The Scroll Room · Kotoba</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="room.css">
+  <script src="../../course-data/curriculum.js" defer></script>
+  <script src="room.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#scrolls">Skip to the scrolls</a>
+  <header class="masthead">
+    <span class="brand"><span class="seal" lang="ja" aria-hidden="true">言</span>Kotoba</span>
+    <span class="preview-label">Local preview</span>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="room-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Foundation course</p>
+        <h1 id="room-title">The Scroll<br>Room</h1>
+        <p>Unroll a lesson in Japanese sound.</p>
+        <div class="hero-actions">
+          <a id="resume-lesson" class="resume-lesson" hidden>
+            <span><strong id="resume-label"></strong><span id="resume-title"></span></span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a id="choose-scroll" class="hero-link" href="#scrolls">Choose a scroll <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <section class="desk" aria-labelledby="scrolls">
+        <h2 id="scrolls" tabindex="-1">On the desk</h2>
+        <p class="section-note">Two scrolls from the Foundation course.</p>
+        <p id="room-status" role="status">Loading scrolls…</p>
+        <noscript><p>Enable JavaScript to open the scrolls.</p></noscript>
+        <div id="choices" class="choices"></div>
+      </section>
+
+      <div class="room-side">
+        <section id="study" class="study" aria-labelledby="study-title" hidden>
+          <div class="study-heading">
+            <div class="study-label">
+              <span id="study-scroll" class="rolled-scroll" aria-hidden="true"></span>
+              <p id="study-unit" class="eyebrow"></p>
+            </div>
+            <button id="close-scroll" class="close-scroll" type="button" aria-label="Close scroll">×</button>
+          </div>
+          <h2 id="study-title" tabindex="-1"></h2>
+          <p id="study-pattern" class="study-pattern" lang="ja"></p>
+          <p id="study-intro"></p>
+          <h3>Lessons in this scroll</h3>
+          <ol id="lessons" class="lessons"></ol>
+        </section>
+
+        <section class="shelf" aria-labelledby="shelf-title">
+          <h2 id="shelf-title">Completed shelf</h2>
+          <p id="shelf-status" class="section-note">Finish all five lessons to place a scroll here.</p>
+          <ul id="completed" class="completed"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>Practice here uses a separate local copy of Kotoba.</footer>
+</body>
+</html>
