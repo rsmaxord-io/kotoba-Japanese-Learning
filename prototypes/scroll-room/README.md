@@ -16,8 +16,9 @@ The room reads unit text and lesson membership from the course's existing `cours
 ## Desktop and mobile walkthrough
 
 1. **Choose a scroll.** On desktop, a tatami room with shōji frames the two scrolls on a low desk. Show each scroll as a labeled button. On a narrow screen, place the two full-width choices above the completed shelf so the art can crop without hiding controls.
-2. **Open and study.** The selected scroll opens in a high-contrast paper panel beside the desk on desktop and inline on mobile. It shows the existing course title, pattern, explanation, and lesson links. Enter, Space, and touch open the scroll. Focus moves to the panel heading. Reduced-motion mode reveals it immediately.
-3. **Return to the room.** Use browser Back from the course to return to the selection. Restore focus to the returning lesson link when possible, and to the scroll button when closing the study panel. Show each scroll on the completed shelf as a revisit control once all five of its lessons are marked practised by the existing course. Keep incomplete scrolls available and show their progress in text.
+2. **Open and study.** A rolled scroll flies from the selected desk control to the study panel beside the desk on desktop and inline on mobile. Focus moves straight to the panel heading. Enter, Space, and touch use the same controls. Reduced-motion mode opens the panel immediately without a flight.
+3. **Resume practice.** The room entrance shows a direct resume link when a lesson in either pilot unit has a valid saved position and is still in progress. It prefers the last saved lesson among those eligible. The matching rows in the study panel also say Resume. Links open the existing sandbox course at the saved lesson, where the course restores its own position.
+4. **Return to the room.** Browser Back restores the selected scroll and focuses the lesson link. Closing the panel returns focus to its opening control. A completed scroll appears on the shelf once all five existing lessons are marked practised.
 
 ## Course integration
 

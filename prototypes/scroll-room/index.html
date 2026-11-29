@@ -23,7 +23,13 @@
         <p class="eyebrow">Foundation course</p>
         <h1 id="room-title">The Scroll<br>Room</h1>
         <p>Unroll a lesson in Japanese sound.</p>
-        <a class="hero-link" href="#scrolls">Choose a scroll <span aria-hidden="true">↓</span></a>
+        <div class="hero-actions">
+          <a id="resume-lesson" class="resume-lesson" hidden>
+            <span><strong id="resume-label"></strong><span id="resume-title"></span></span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a id="choose-scroll" class="hero-link" href="#scrolls">Choose a scroll <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
     </section>
 
@@ -39,7 +45,10 @@
       <div class="room-side">
         <section id="study" class="study" aria-labelledby="study-title" hidden>
           <div class="study-heading">
-            <p id="study-unit" class="eyebrow"></p>
+            <div class="study-label">
+              <span id="study-scroll" class="rolled-scroll" aria-hidden="true"></span>
+              <p id="study-unit" class="eyebrow"></p>
+            </div>
             <button id="close-scroll" class="close-scroll" type="button" aria-label="Close scroll">×</button>
           </div>
           <h2 id="study-title" tabindex="-1"></h2>

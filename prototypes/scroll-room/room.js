@@ -15,11 +15,16 @@
   const completed = document.querySelector('#completed');
   const shelfStatus = document.querySelector('#shelf-status');
   const study = document.querySelector('#study');
+  const studyScroll = document.querySelector('#study-scroll');
   const title = document.querySelector('#study-title');
   const lessons = document.querySelector('#lessons');
+  const resumeLink = document.querySelector('#resume-lesson');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const scrolls = new Map();
   let selected = null;
   let openedFrom = null;
+  let flight = null;
+  let resumeTarget = null;
 
   status.hidden = preview;
   if (!preview) status.textContent = 'Open the local preview to launch lessons and see practice progress.';
@@ -37,7 +42,7 @@
     button.setAttribute('aria-controls', 'study');
     button.setAttribute('aria-expanded', 'false');
     button.append(...content);
-    button.addEventListener('click', () => openScroll(unit.n, source, true));
+    button.addEventListener('click', () => openScroll(unit.n, source, button));
     return button;
   }
 
@@ -61,17 +66,17 @@
     ]);
     shelfItem.append(shelfButton);
     completed.append(shelfItem);
-    scrolls.set(unit.n, { unit, unitLessons, choice, count, shelfButton, shelfItem });
+    scrolls.set(unit.n, { unit, unitLessons, choice, mark, count, shelfButton, shelfItem });
   }
 
   function readProgress() {
     if (!preview) return null;
     try {
       const raw = localStorage.getItem(progressKey);
-      if (raw === null) return {};
+      if (raw === null) return { done: {} };
       const state = JSON.parse(raw);
       const done = state?.done;
-      return state?.version === 1 && done && typeof done === 'object' && !Array.isArray(done) ? done : null;
+      return state?.version === 1 && done && typeof done === 'object' && !Array.isArray(done) ? state : null;
     } catch {
       return null;
     }
@@ -81,8 +86,45 @@
     return !!done && Object.hasOwn(done, id) && !!done[id];
   }
 
+  function inProgress(progress, id) {
+    const position = progress?.positions?.[id];
+    return !practised(progress?.done, id) && position && Number.isInteger(position.stage) &&
+      position.stage >= 0 && position.stage <= 4 && Number.isInteger(position.unlocked) &&
+      position.unlocked >= position.stage && position.unlocked <= 4;
+  }
+
+  function lessonHref(id) {
+    return `../../course.html?sandbox=1#lesson-${id}`;
+  }
+
+  function rememberLesson(event, unit, source, lesson) {
+    if (!event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+      history.replaceState({ unit, source, lesson }, '');
+    }
+  }
+
+  function refreshResume(progress) {
+    const inProgressLessons = [...scrolls.values()].flatMap(scroll => scroll.unitLessons)
+      .filter(lesson => inProgress(progress, lesson.id));
+    resumeTarget = inProgressLessons.find(lesson => lesson.id === Number(progress?.last)) ?? inProgressLessons[0];
+    if (resumeTarget) {
+      resumeLink.href = lessonHref(resumeTarget.id);
+      document.querySelector('#resume-label').textContent = `Resume lesson ${resumeTarget.id}`;
+      document.querySelector('#resume-title').textContent = resumeTarget.title;
+    } else if (document.activeElement === resumeLink) {
+      document.querySelector('#choose-scroll').focus();
+    }
+    resumeLink.hidden = !resumeTarget;
+  }
+
+  resumeLink.addEventListener('click', event => {
+    rememberLesson(event, resumeTarget.unit, 'desk', resumeTarget.id);
+  });
+
   function refreshProgress() {
-    const done = readProgress();
+    const progress = readProgress();
+    const done = progress?.done;
+    refreshResume(progress);
     let onShelf = 0;
     for (const scroll of scrolls.values()) {
       const total = scroll.unitLessons.length;
@@ -96,9 +138,12 @@
     shelfStatus.hidden = onShelf > 0;
     shelfStatus.textContent = done ? 'Finish all five lessons to place a scroll here.' : 'Local practice progress is unavailable.';
     for (const row of lessons.querySelectorAll('[data-lesson]')) {
-      row.querySelector('.lesson-state').textContent = practised(done, row.dataset.lesson)
+      const id = Number(row.dataset.lesson);
+      const started = inProgress(progress, id);
+      row.classList.toggle('lesson-in-progress', !!started);
+      row.querySelector('.lesson-state').textContent = practised(done, id)
         ? 'Practised'
-        : preview ? 'Open →' : '';
+        : started ? 'Resume →' : preview ? 'Open →' : '';
     }
   }
 
@@ -115,19 +160,49 @@
     row.dataset.lesson = lesson.id;
     row.append(textElement('span', 'lesson-title', lesson.title), textElement('span', 'lesson-state', ''));
     if (preview) {
-      row.href = `../../course.html?sandbox=1#lesson-${lesson.id}`;
-      row.addEventListener('click', event => {
-        if (!event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
-          history.replaceState({ unit: selected, source: openedFrom, lesson: lesson.id }, '');
-        }
-      });
+      row.href = lessonHref(lesson.id);
+      row.addEventListener('click', event => rememberLesson(event, lesson.unit, openedFrom, lesson.id));
     }
     const item = document.createElement('li');
     item.append(row);
     return item;
   }
 
-  function openScroll(number, source, interactive) {
+  function stopFlight() {
+    flight?.remove();
+    flight = null;
+    study.classList.remove('is-unrolling');
+  }
+
+  function flyScroll(mark) {
+    if (reduceMotion.matches || typeof studyScroll.animate !== 'function') return;
+
+    const start = mark.getBoundingClientRect();
+    const finish = studyScroll.getBoundingClientRect();
+    const viewportHeight = document.documentElement.clientHeight;
+    const startY = Math.min(viewportHeight - 12, Math.max(12, start.top + start.height / 2));
+    const dx = start.left + (start.width - finish.width) / 2 - finish.left;
+    const dy = startY - finish.top - finish.height / 2;
+    const copy = studyScroll.cloneNode();
+    copy.removeAttribute('id');
+    copy.classList.add('is-flying');
+    copy.style.left = `${finish.left}px`;
+    copy.style.top = `${finish.top}px`;
+    study.classList.add('is-unrolling');
+    document.body.append(copy);
+    flight = copy;
+    const animation = copy.animate([
+      { transform: `translate(${dx}px, ${dy}px) rotate(-52deg) scale(.78)` },
+      { transform: `translate(${dx * .48}px, ${dy * .48 - 22}px) rotate(16deg) scale(1.2)`, offset: .57 },
+      { transform: 'none' },
+    ], { duration: 420, easing: 'cubic-bezier(.25,.65,.32,1)' });
+    animation.onfinish = () => {
+      if (flight === copy) stopFlight();
+    };
+  }
+
+  function openScroll(number, source, trigger) {
+    stopFlight();
     const scroll = scrolls.get(number);
     selected = number;
     openedFrom = source;
@@ -139,20 +214,18 @@
     study.hidden = false;
     setExpanded();
     refreshProgress();
-    if (interactive) {
+    if (trigger) {
       history.replaceState({ unit: number, source }, '');
-      study.classList.remove('is-opening');
-      requestAnimationFrame(() => {
-        if (!study.hidden) study.classList.add('is-opening');
-      });
-      title.focus();
+      title.focus({ preventScroll: true });
+      title.scrollIntoView({ block: 'nearest' });
+      if (source === 'desk') flyScroll(scroll.mark);
     }
   }
 
   function closeScroll() {
     const scroll = scrolls.get(selected);
+    stopFlight();
     study.hidden = true;
-    study.classList.remove('is-opening');
     selected = null;
     setExpanded();
     history.replaceState(null, '');
@@ -165,8 +238,11 @@
     if (event.key === 'Escape') closeScroll();
   });
 
-  if (scrolls.has(history.state?.unit)) openScroll(history.state.unit, history.state.source, false);
+  if (scrolls.has(history.state?.unit)) openScroll(history.state.unit, history.state.source);
   refreshProgress();
+  reduceMotion.addEventListener('change', stopFlight);
+  window.addEventListener('resize', stopFlight);
+  window.addEventListener('pagehide', stopFlight);
   window.addEventListener('storage', event => {
     if (event.key === progressKey || event.key === null) refreshProgress();
   });
@@ -174,6 +250,9 @@
     refreshProgress();
     const previousLesson = history.state?.lesson;
     if (previousLesson) {
+      if (history.state.unit !== selected && scrolls.has(history.state.unit)) {
+        openScroll(history.state.unit, history.state.source);
+      }
       lessons.querySelector(`a[data-lesson="${Number(previousLesson)}"]`)?.focus();
       history.replaceState({ unit: selected, source: openedFrom }, '');
     }
