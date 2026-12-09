@@ -539,7 +539,7 @@ window.KOTOBA_OUTPUT = (window.KOTOBA_OUTPUT || []).concat([
     write: 'Write a short opinion paragraph with fact, opinion, reason, and conclusion.',
     writeModel: { jp: 'この ぶんは にほんの きょういくに ついて かいて あります。わたしは その いけんに さんせいです。なぜなら、じっさいに こどもが たのしそうだからです。つまり、きょういくは たいせつです。', en: 'This text is about Japanese education. I agree with that opinion. That is because the children actually look happy. In short, education is important.', ks: 'この ぶん、にほんの きょういくに ついて かいてあるわ。わたし、その いけんに さんせいやで。なぜなら、じっさいに こどもが たのしそうやからや。つまり、きょういくは たいせつやわ。' },
     speak: 'Give a one-minute opinion with fact, opinion, reason, and conclusion.',
-    speakModel: { jp: 'この まちは こうつうが べんりです。わたしは ここに すむ べきだと おもいます。なぜなら、でんしゃが おおくて、かいものが らくなからです。つまり、くらしやすい まちです。', en: 'This town has convenient transport. I think people should live here. That is because there are many trains and shopping is easy. In short, it is an easy town to live in.', ks: 'この まち、こうつう べんりやで。わたし、ここに すむ べきやと おもうわ。なぜなら、でんしゃ おおくて、かいもの らくやからや。つまり、くらしやすい まちやで。' } },
+    speakModel: { jp: 'この まちは こうつうが べんりです。わたしは ここに すむ べきだと おもいます。なぜなら、でんしゃが おおくて、かいものが らくだからです。つまり、くらしやすい まちです。', en: 'This town has convenient transport. I think people should live here. That is because there are many trains and shopping is easy. In short, it is an easy town to live in.', ks: 'この まち、こうつう べんりやで。わたし、ここに すむ べきやと おもうわ。なぜなら、でんしゃ おおくて、かいもの らくやからや。つまり、くらしやすい まちやで。' } },
 
   { n: 91,
     write: 'Write two sentences about a series that starts with one event: を皮切りに.',
