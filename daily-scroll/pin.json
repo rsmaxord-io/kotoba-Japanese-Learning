@@ -1,0 +1,41 @@
+{
+  "edition": "scroll-pilot.1",
+  "interface_version": 1,
+  "candidate_base_commit": "fa00409",
+  "candidate_sha256": {
+    "beginner-data.js": "e2975e77951fcb147f890131fc31ac631169b2de0e4b96cfa277f37db1b5a1c5",
+    "beginner-data.json": "ce70554889c2b09f228896b6500a7ceb3ad4dd224db7cff80ae407950eb2e7b3",
+    "beginner.js": "0b2e624116ceba45571112180b1409ff632eacc940f5e10bd774ce88ae6fcb41",
+    "course-authoring/build_curriculum.cjs": "4da390c8707a8496003f761d118fce57e63577f7966823dc9a2b8e6a8d637dd8",
+    "course-authoring/build_listening_reviews.cjs": "f4fe9919c2575b8153fa1b86f7612e4690177f7d5ebc39f8d631c4b5f519f122",
+    "course-authoring/listening-reviews-legacy.json": "d726455a0c6136b7a13df94af75a2395d172bab9fcc309ed4debb9532c1868cd",
+    "course-core.js": "95fcb62bd11d4b197b12bacce9e4bcd6b83e5b415ca455975e77dacd7e4945eb",
+    "course-data/audio.js": "170df77deefd7875ea74cf89c5523b4ab61a0275a42307a75a9b59b946a19333",
+    "course-data/curriculum.js": "871a82a4d05499f0ce6c89084055be53d0d57bd25c8e5d4357c9379f13b3b620",
+    "course-data/curriculum.json": "5dcb23cd817af32550539fb84ba1a4fb9e2735c5da7afd63474ddf0ecf9ba221",
+    "course-data/listening-reviews.js": "cb5140f10f416d7103f9547f04eb9307bfcb36b9e30d307b5757a9f98176ca10",
+    "course.html": "9c5aff41b666d03096aa1998e10857941548b726d8c812822bf47032ffb032d3",
+    "course.js": "3247ea357c707ed2357001e9ebf3cf14c17a63c4173721d584d2ba90d664eab8",
+    "docs/curriculum/SCROLL-INTEGRATION.md": "7aa11b975866c727263a7da042663d079e52b0bd686a443623691234e7c01e4d",
+    "foundation-romaji.js": "63cdf77164507f92f3c4c6429d0418055c224fb898c42dae1e804c1afcecc5b8",
+    "index.html": "329cbf5a871fafe6a472e19db2a7950c37d44622d3879cfded135facf5106ca7",
+    "learn.html": "02f7aa71a107542bafd9e902b380bf6f638497d2e461749cb59cb47d04383de4",
+    "learn.js": "e459e6cb85183edd4663aaae89d846314e55f126dd42fc336c67ed3a3bc4f702",
+    "learner-hub.js": "a020fb87c73b4bff6327fdae9913af7229219e1b60ab42b60efd603cd6c2769d",
+    "review-lab.html": "1de2770bbbc88070386e51986a465aebe55e95b7b8c5414cca51e43f95b2d3c7",
+    "review-lab.js": "491a15356f48b31d81a8819f42c4f3dcdda6ee41772aa84031802b095d17ea03"
+  },
+  "lesson_count": 550,
+  "foundation_order": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    2,
+    7,
+    8,
+    9,
+    10
+  ]
+}

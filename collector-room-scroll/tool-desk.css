@@ -1,0 +1,67 @@
+@font-face {font-family:RoomMincho;src:url(reader/assets/ShipporiMincho-Medium.woff2);font-display:swap}
+.room-tool {scroll-padding-top:3.75rem}
+.room-tool body {
+  --blue:#214d57;--surface:#faf0d9;--bg:#ecdec4;--ink:#32291f;--muted:#665a48;--line:#b9a687;
+  --tint:#e3e8dc;--soft:#ede3ce;--radius:4px;
+  background:#583720 url(reader/assets/worktable.webp) center / cover fixed;
+}
+.room-tool body.dark {
+  --ink:#f4e9cf;--surface:#302b24;--bg:#26231d;--muted:#d2c4a9;--line:#85765d;--blue:#acd9dd;--soft:#39342b;--tint:#354140
+}
+.room-tool .tool-desk {position:sticky;top:0;z-index:15;display:flex;align-items:center;justify-content:space-between;gap:1em;
+  padding:0 clamp(12px,4vw,60px);color:#fff3d8;background:#34271fee;font:18px Georgia,serif}
+.tool-desk a {font-size:clamp(14px,2vw,18px);display:inline-flex;align-items:center;min-height:48px;color:inherit}
+.room-tool :is(.top,.layout,.practice-main,.discovery-wrap,.learn-main,#learning-app,#practice-app,#discovery-app,#app) {
+  background-color:var(--bg);background-image:url(reader/assets/fibre.webp)
+}
+.room-tool body.dark :is(.top,.layout,.practice-main,.discovery-wrap,.learn-main,#learning-app,#practice-app,#discovery-app,#app) {background-image:none}
+.room-tool :is(h1,h2,h3,.brand) {font-family:RoomMincho,Georgia,serif;letter-spacing:normal}
+.room-tool .top {height:auto;min-height:52px;padding-block:.2em}
+.room-tool .brand-note {display:none}
+.room-tool .seal,.room-tool .primary {background:var(--blue);color:var(--surface)}
+.room-tool :is(.practice-main,.discovery-wrap,.layout) {border-inline:1px solid var(--line)}
+.room-tool .practice-tabs a,.room-tool .practice-toolbar,.room-tool .discovery-nav a {border-radius:3px}
+
+.room-tool .tool-desk {background:#33281f;color:#fff4df;position:sticky}
+.tool-desk .room-brand {font:600 1.55rem RoomMincho,Georgia,serif;text-decoration:none}
+.tool-desk [data-origin-link] {font:500 0.96rem system-ui,sans-serif;text-underline-offset:0.28em}
+.room-tool :focus-visible {outline:3px solid #176175;outline-offset:3px}
+.tool-desk a:focus-visible {outline-color:#fff4df}
+.room-tool :is(.learning-main,.word-ledger,.review-modes) {background:var(--bg) url(reader/assets/fibre.webp);color:var(--ink)}
+.room-tool :is(.learning-main,.word-ledger,.discovery-wrap,.practice-main) {margin:0 auto;width:min(100%,72rem);padding:clamp(20px,3vw,48px);box-sizing:border-box}
+.room-tool :is(.learning-main,.word-ledger) {max-width:58rem}
+.room-tool .review-modes {display:flex;flex-wrap:wrap;gap:0 1.2rem;padding:0 clamp(16px,3vw,44px);max-width:58rem;margin:0 auto;border-bottom:1px solid var(--line);box-sizing:border-box}
+.room-tool .learning-main .review-modes {margin:-.4rem 0 1.75rem;padding:0}
+.review-modes a {display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
+.review-modes [aria-current] {border-bottom:2px solid var(--blue);font-weight:700}
+.room-tool .layout.focused-layout {width:min(100%,58rem);max-width:58rem;margin:auto;min-height:0}
+.room-tool :is(.learning-main .learning-panel,.practice-toolbar,.review-grid .objective) {border-radius:4px}
+.room-tool :is(.learning-main button.primary,.primary) {background:var(--blue);color:var(--surface)}
+.room-tool :is(.practice-heading h1,.learning-main h1,.heading-row h1,.discovery-title h1,.word-ledger h1) {font:500 clamp(2rem,4vw,3rem)/1.2 RoomMincho,Georgia,serif;color:var(--ink);margin:0 0 .5rem;letter-spacing:normal}
+.room-tool :is(.practice-heading,.discovery-title,.heading-row) {padding:0;margin:0 0 clamp(16px,2.5vw,32px);min-height:0}
+.room-tool .discovery-title {align-items:start}
+.room-tool .discovery-title > div:first-child > p,.room-tool .practice-heading p {max-width:60ch}
+.room-tool .review-modes + #app {background:transparent}
+.room-tool .word-ledger label {display:block;font-weight:650;margin:1.75rem 0 .35rem}
+.word-ledger input {width:100%;max-width:32rem;min-height:44px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:2px;padding:8px 12px;font:inherit}
+.word-ledger ul {padding:0;margin:0 0 1.5rem;list-style:none}
+.word-ledger li {display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.5rem 0;border-top:1px solid var(--line)}
+.word-ledger details {flex:1;min-width:0}
+.word-ledger small {display:block;font-size:1rem;margin-left:1.25rem}
+.word-ledger summary {padding:.4rem 0;cursor:pointer;min-height:44px}
+.word-ledger summary b {font-size:1.75rem;font-weight:500}
+.word-ledger li a,.word-ledger > a {display:inline-flex;align-items:center;min-height:44px;color:var(--blue);margin-right:1rem}
+@media (max-width:640px) {
+  .room-tool :is(.learning-main,.word-ledger,.discovery-wrap,.practice-main) {padding:20px 14px}
+  .room-tool .review-modes {gap:0 .8rem;font-size:.9rem}
+  .room-tool .discovery-title .passport {position:static}
+}
+.room-tool .kana-help {grid-row:auto;top:4rem;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent}
+.room-tool .kana-chart button,.room-tool .practice-toolbar button {border-radius:4px}
+.room-tool .learning-panel[data-has-due=false] :is(#review-options,.hub-actions,p) {display:none}
+.room-tool .learning-panel[data-has-due=false]:has([data-review-empty-hint][hidden]) {display:none}
+.room-tool .empty {border:0;border-top:1px solid var(--line);border-radius:0;text-align:left;background:none;padding:1.4rem 0}
+
+.desk-nav.tool-desk { height:auto;min-height:48px;box-sizing:border-box;padding:0 clamp(12px,4vw,60px);background:#33281f;color:#fff4df }
+.desk-nav.tool-desk a { padding:0; }
+.manual-review a { display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.25em }

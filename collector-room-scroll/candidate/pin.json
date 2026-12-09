@@ -1,0 +1,40 @@
+{
+  "edition": "scroll-pilot.1",
+  "base": "fa00409d69911dabf382474115f97b23ca860b2d",
+  "curriculumJsonSHA256": "5dcb23cd817af32550539fb84ba1a4fb9e2735c5da7afd63474ddf0ecf9ba221",
+  "candidateFiles": {
+    "course.js": "3247ea357c707ed2357001e9ebf3cf14c17a63c4173721d584d2ba90d664eab8",
+    "course-core.js": "95fcb62bd11d4b197b12bacce9e4bcd6b83e5b415ca455975e77dacd7e4945eb",
+    "foundation-romaji.js": "63cdf77164507f92f3c4c6429d0418055c224fb898c42dae1e804c1afcecc5b8",
+    "beginner.js": "0b2e624116ceba45571112180b1409ff632eacc940f5e10bd774ce88ae6fcb41",
+    "learner-hub.js": "a020fb87c73b4bff6327fdae9913af7229219e1b60ab42b60efd603cd6c2769d",
+    "learn.js": "e459e6cb85183edd4663aaae89d846314e55f126dd42fc336c67ed3a3bc4f702",
+    "lesson-351.js": "a45ab52fff15d786193925aa45462b98b4183dad20ad1ac7bc6725ce5560b858",
+    "learner-core.js": "6ec73264cd374e14b751ac51539ca72ce0002b7f572c341323e2fdd02d22e2e5",
+    "learner-write-lock.js": "9738b3a74acf1ebb3bfe8ce1684d2ee6e094c91ca81142daf66d1a6c6ec16fdd",
+    "audio-player.js": "05d35e6f7676f604f6115bac1f74983c43a806e6cc8918f9afc9b606be8a6714",
+    "course-data/curriculum.js": "871a82a4d05499f0ce6c89084055be53d0d57bd25c8e5d4357c9379f13b3b620",
+    "course-data/audio.js": "170df77deefd7875ea74cf89c5523b4ab61a0275a42307a75a9b59b946a19333",
+    "course-data/listening-reviews.js": "cb5140f10f416d7103f9547f04eb9307bfcb36b9e30d307b5757a9f98176ca10",
+    "course-data/lesson-351-audio.js": "406fda8e197ad243f2f43267a053dafb3b5923f79d26b3ef466e3d156a8f0794",
+    "beginner-audio.js": "e8198ddaab60008ee399b3f76b66fc18e84fb85c4e1b9c3553e090df0946a2e7",
+    "editorial-audio.js": "4e0204a294160be5f2125dbdf1286eec959a4386a4fdfdd9f5a9adbf11d68f40",
+    "journey-audio.js": "eda80ec7aac6b4843222e18c3320f02acd0726f7eefadccfca2c71f3194d38dc",
+    "journey-data.js": "f665a5c4f71b41bd21f14d68d88f60d9de2f7e810fb44c7a40f91b08f59052fc"
+  },
+  "authoringEvidenceSHA256": "52a92576339107c729dfc802c98a161d2516286c5aa808dcfe88a0bcf3bc00de",
+  "source": "../kotoba-curriculum-remediation",
+  "foundationOrder": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    2,
+    7,
+    8,
+    9,
+    10
+  ],
+  "manifest": "audit/curriculum-remediation/scroll-preparation/edition-verification.json"
+}

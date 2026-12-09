@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="feedback-build" content="31695f826152">
+<meta name="feedback-endpoint" content="https://formspree.io/f/xpprwyaw">
+<title>Leave a note · Kotoba</title>
+<link rel="stylesheet" href="note.css">
+<script defer src="note.js"></script>
+</head>
+<body>
+<main>
+<header><span>Kotoba</span><button type="button" id="back">Return to collection</button></header>
+<h1>Help us make Kotoba better.</h1>
+<p class="intro">Kotoba grows with its learners. Whether something isn't working, you have an idea, or there's something you love, we'd love to hear from you.</p>
+<form>
+<noscript>Enable JavaScript to send a note.</noscript>
+<fieldset disabled>
+<label for="category">Feedback category</label>
+<select id="category" required>
+<option value="">Choose a category</option>
+<option value="bug">Report a bug</option>
+<option value="suggestion">Suggest an improvement</option>
+<option value="lesson">Report a lesson, audio or translation issue</option>
+<option value="love">Share something you love</option>
+<option value="other">Other feedback</option>
+</select>
+<label for="message">Your message</label>
+<textarea id="message" rows="4" maxlength="3000" required placeholder="What would you like us to know?"></textarea>
+<p class="hint">Up to 3,000 characters. Please leave out private learning records.</p>
+<p class="hint" id="processor" hidden>Your note is sent by email to the Kotoba team through Formspree, a third-party form service, which may keep a copy. Nothing else from this browser is sent.</p>
+<div class="trap" aria-hidden="true"><label for="gotcha">Leave this field empty</label><input id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<details><summary>Add contact details (optional)</summary>
+<label for="nickname">Name or nickname (optional)</label><input id="nickname" maxlength="80" autocomplete="off">
+<label for="email">Email for follow-up (optional)</label><input id="email" type="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" maxlength="254" autocomplete="off">
+</details>
+<label class="check"><input id="quote" type="checkbox">Kotoba may quote my feedback anonymously in future updates.</label>
+<label class="check" id="context-label" hidden><input id="include" type="checkbox">Include the following learning context</label>
+<p class="context" id="context"></p>
+</fieldset>
+<button class="send" type="submit" disabled>Send feedback</button>
+</form>
+<p id="status" role="status" tabindex="-1"></p>
+</main>
+</body>
+</html>

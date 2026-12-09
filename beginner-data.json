@@ -1,0 +1,1423 @@
+[
+  {
+    "id": 1,
+    "skill": "discover",
+    "title": "Five vowels on a picture map",
+    "goal": "Read three labels made from the five vowel signs.",
+    "scene": "A picture map for an open house needs a colour swatch, a building label, and an arrow label.",
+    "words": [
+      {
+        "jp": "あお",
+        "reading": "ao",
+        "en": "blue",
+        "visual": "●"
+      },
+      {
+        "jp": "いえ",
+        "reading": "ie",
+        "en": "house",
+        "visual": "⌂"
+      },
+      {
+        "jp": "うえ",
+        "reading": "ue",
+        "en": "above",
+        "visual": "↑"
+      }
+    ],
+    "notice": "The vowel row is あ い う え お. Read from left to right and keep one steady sound per sign.",
+    "questions": [
+      {
+        "prompt": "Which label goes on the blue swatch?",
+        "options": [
+          "あお",
+          "いえ",
+          "うえ"
+        ],
+        "answer": 0,
+        "why": [
+          "That label names the blue swatch.",
+          "This names the building.",
+          "This names the space over the building."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which label begins with i and ends with e?",
+        "options": [
+          "うえ",
+          "いえ",
+          "あお"
+        ],
+        "answer": 1,
+        "why": [
+          "This starts with u.",
+          "You found the house label.",
+          "This starts with a and ends with o."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "お",
+        "え",
+        "あ"
+      ],
+      "target": "あお"
+    },
+    "use": "A visitor needs to mark a blue folder. Give the colour label in kana or romaji, or say it and note the two vowels you said.",
+    "model": "あお",
+    "checks": [
+      "I chose a label for blue.",
+      "I gave both vowels a beat."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 2,
+    "skill": "listen",
+    "title": "Hear which vowel comes first",
+    "goal": "Distinguish two labels that both end with e.",
+    "scene": "A guide is reading labels from a map. The first sound tells you whether to point to a house or above it.",
+    "words": [
+      {
+        "jp": "いえ",
+        "reading": "ie",
+        "en": "house",
+        "visual": "⌂"
+      },
+      {
+        "jp": "うえ",
+        "reading": "ue",
+        "en": "above",
+        "visual": "↑"
+      }
+    ],
+    "notice": "Say いえ and うえ slowly. Keep the e the same in both and listen to what changes at the start.",
+    "questions": [
+      {
+        "prompt": "Listen to the guide’s first label. Which meaning fits?",
+        "options": [
+          "House",
+          "Above",
+          "Blue"
+        ],
+        "answer": 0,
+        "why": [
+          "The first sound is i, for the house label.",
+          "The above label starts with u.",
+          "The blue label ends with o."
+        ],
+        "audio": "いえ"
+      },
+      {
+        "prompt": "Listen to the guide’s second label. Where should you point?",
+        "options": [
+          "House",
+          "Blue",
+          "Above"
+        ],
+        "answer": 2,
+        "why": [
+          "House starts with i. The guide starts with u here.",
+          "The colour label starts with a.",
+          "That’s the label for the space above."
+        ],
+        "audio": "うえ"
+      }
+    ],
+    "build": {
+      "pieces": [
+        "え",
+        "い",
+        "う"
+      ],
+      "target": "うえ"
+    },
+    "use": "Give a partner the label to place above a picture. Type it or say it and describe the first sound.",
+    "model": "うえ",
+    "checks": [
+      "I chose above.",
+      "I checked that the first sound was u."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 3,
+    "skill": "read",
+    "title": "Read labels for a small map",
+    "goal": "Choose a map label by reading its first vowel.",
+    "scene": "Someone has laid the map labels out next to the wrong drawings. Check the labels before you move them.",
+    "words": [
+      {
+        "jp": "いえ",
+        "reading": "ie",
+        "en": "house",
+        "visual": "⌂"
+      },
+      {
+        "jp": "うえ",
+        "reading": "ue",
+        "en": "above",
+        "visual": "↑"
+      }
+    ],
+    "notice": "In いえ and うえ the second sign is the same. Read from the left to see which label you have.",
+    "questions": [
+      {
+        "prompt": "The label いえ belongs beside which symbol?",
+        "options": [
+          "↑ Arrow above",
+          "⌂ House",
+          "● Blue colour"
+        ],
+        "answer": 1,
+        "why": [
+          "This points above the building.",
+          "This symbol stands for the building.",
+          "This is a colour swatch."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which kana starts the label meaning above?",
+        "options": [
+          "い",
+          "あ",
+          "う"
+        ],
+        "answer": 2,
+        "why": [
+          "This is the first sign in the house label.",
+          "This starts the colour label.",
+          "The above label begins with u."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "え",
+        "う",
+        "い"
+      ],
+      "target": "いえ"
+    },
+    "use": "Put two labels on a sketch, one on a house and one above the roof. Add them in kana or romaji, or describe how you read them aloud.",
+    "model": "いえ / うえ",
+    "checks": [
+      "I assigned a label to each spot.",
+      "I checked the first vowel of each label."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 4,
+    "skill": "write",
+    "title": "Make a two-label picture card",
+    "goal": "Write two short labels and compare the order of the signs.",
+    "scene": "You are making a card with space for a blue swatch and a house drawing.",
+    "words": [
+      {
+        "jp": "あお",
+        "reading": "ao",
+        "en": "blue",
+        "visual": "●"
+      },
+      {
+        "jp": "いえ",
+        "reading": "ie",
+        "en": "house",
+        "visual": "⌂"
+      }
+    ],
+    "notice": "Say あお before you write. The end of the word should match the o sound you just said.",
+    "questions": [
+      {
+        "prompt": "Which label belongs under the house drawing?",
+        "options": [
+          "あお",
+          "うえ",
+          "いえ"
+        ],
+        "answer": 2,
+        "why": [
+          "This belongs with the blue swatch.",
+          "This points to the space above something.",
+          "This names the building."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which spelling goes next to the blue swatch?",
+        "options": [
+          "おあ",
+          "あお",
+          "あえ"
+        ],
+        "answer": 1,
+        "why": [
+          "The vowels have swapped places.",
+          "The blue label starts with a and ends with o.",
+          "The last sound here is e."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "え",
+        "お",
+        "あ"
+      ],
+      "target": "あお"
+    },
+    "use": "Make a label for each part of the card. Then compare your two labels and note one kana you checked.",
+    "model": "あお / いえ",
+    "checks": [
+      "I made both labels.",
+      "I checked the order in the colour label."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 5,
+    "skill": "speak",
+    "title": "Say two labels for a visitor",
+    "goal": "Say the colour and building labels with an even pulse.",
+    "scene": "A visitor is looking at your picture card. Use short words to point out the swatch and the house.",
+    "words": [
+      {
+        "jp": "あお",
+        "reading": "ao",
+        "en": "blue",
+        "visual": "●"
+      },
+      {
+        "jp": "いえ",
+        "reading": "ie",
+        "en": "house",
+        "visual": "⌂"
+      }
+    ],
+    "notice": "In いえ, let i and e each last one beat. Keep the pulse even when you switch to あお.",
+    "questions": [
+      {
+        "prompt": "How many beats are in あお?",
+        "options": [
+          "One",
+          "Three",
+          "Two"
+        ],
+        "answer": 2,
+        "why": [
+          "Give each vowel its own beat.",
+          "There are two vowel sounds.",
+          "Give the a and o sounds one beat each."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "How many vowel beats are in いえ?",
+        "options": [
+          "One",
+          "Two",
+          "Four"
+        ],
+        "answer": 1,
+        "why": [
+          "Give i and e a beat each.",
+          "The two written vowels give two beats.",
+          "Each vowel gets a single beat."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "え",
+        "い",
+        "あ"
+      ],
+      "target": "いえ"
+    },
+    "use": "Point to the swatch, then the house, and say the labels. Describe what helped you keep the vowels clear.",
+    "model": "あお / いえ",
+    "checks": [
+      "I said both labels.",
+      "I could hear the two vowels in each."
+    ],
+    "minutes": 6
+  },
+  {
+    "id": 6,
+    "skill": "discover",
+    "title": "An extra vowel beat in a family label",
+    "goal": "Tell two family labels apart by the length of a.",
+    "scene": "Two photographs need different labels. The aunt and grandmother words differ by a single vowel beat.",
+    "words": [
+      {
+        "jp": "おばさん",
+        "reading": "obasan",
+        "en": "aunt",
+        "visual": "●"
+      },
+      {
+        "jp": "おばあさん",
+        "reading": "obaasan",
+        "en": "grandmother",
+        "visual": "●"
+      }
+    ],
+    "notice": "おばさん has four beats: o · ba · sa · n. おばあさん has five: o · ba · a · sa · n.",
+    "questions": [
+      {
+        "prompt": "Which label belongs on the grandmother’s photo?",
+        "options": [
+          "おばさん",
+          "おばあさん",
+          "いえ"
+        ],
+        "answer": 1,
+        "why": [
+          "This is the aunt label.",
+          "This label keeps a for an extra beat.",
+          "This is the house label."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which label takes five beats to say?",
+        "options": [
+          "おばあさん",
+          "おばさん",
+          "あお"
+        ],
+        "answer": 0,
+        "why": [
+          "The two a beats make five beats in all.",
+          "This one takes four beats.",
+          "This colour label takes two beats."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "お",
+        "ば",
+        "あ",
+        "さ",
+        "ん"
+      ],
+      "target": "おばあさん"
+    },
+    "use": "Label a fictional grandmother’s photograph. Say the label to keep the long a clear, then write it or describe how you said it.",
+    "model": "おばあさん",
+    "checks": [
+      "I named the grandmother.",
+      "I kept a for two beats."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 7,
+    "skill": "listen",
+    "title": "Hear the difference between two relatives",
+    "goal": "Identify the relative by listening for how long a lasts.",
+    "scene": "A guide reads two names for the family album. Listen for which word stays on the a sound longer.",
+    "words": [
+      {
+        "jp": "おばさん",
+        "reading": "obasan",
+        "en": "aunt",
+        "visual": "●"
+      },
+      {
+        "jp": "おばあさん",
+        "reading": "obaasan",
+        "en": "grandmother",
+        "visual": "●"
+      }
+    ],
+    "notice": "Tap a beat for each part of おばあさん and おばさん as you listen. The long version stays on a for two taps.",
+    "questions": [
+      {
+        "prompt": "Listen to the first label. Who is it for?",
+        "options": [
+          "Grandmother",
+          "Aunt",
+          "Teacher"
+        ],
+        "answer": 0,
+        "why": [
+          "The long a identifies the grandmother.",
+          "The aunt label has a short a.",
+          "This recording names a relative."
+        ],
+        "audio": "おばあさん"
+      },
+      {
+        "prompt": "Listen to the second label. Who is it for?",
+        "options": [
+          "Teacher",
+          "Grandmother",
+          "Aunt"
+        ],
+        "answer": 2,
+        "why": [
+          "You heard a short a in the aunt label.",
+          "The grandmother label holds a an extra beat.",
+          "The short a identifies the aunt."
+        ],
+        "audio": "おばさん"
+      }
+    ],
+    "build": {
+      "pieces": [
+        "お",
+        "ば",
+        "さ",
+        "ん",
+        "あ"
+      ],
+      "target": "おばさん"
+    },
+    "use": "Tell a partner which label to put under the aunt’s picture. Type it or say it and describe the length of a.",
+    "model": "おばさん",
+    "checks": [
+      "I chose the aunt label.",
+      "I used one a beat after b."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 8,
+    "skill": "read",
+    "title": "Find the small pause in a stamp label",
+    "goal": "Read a postage label and recognise the small closure before t.",
+    "scene": "A letter needs a stamp. Three labels look similar, and the right one has a small kana in the middle.",
+    "words": [
+      {
+        "jp": "きって",
+        "reading": "kitte",
+        "en": "postage stamp",
+        "visual": "〒"
+      }
+    ],
+    "notice": "In きって, the small っ takes one beat. After ki, hold your tongue in position for t for one beat, then release it into te.",
+    "questions": [
+      {
+        "prompt": "Which spelling has the small closure sign?",
+        "options": [
+          "きて",
+          "きつて",
+          "きって"
+        ],
+        "answer": 2,
+        "why": [
+          "This has only two kana.",
+          "This has a full-sized tsu.",
+          "The middle sign is small in the stamp label."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "How do you time the middle beat in きって?",
+        "options": [
+          "Say a full tsu",
+          "Hold before t",
+          "Delete it"
+        ],
+        "answer": 1,
+        "why": [
+          "A full tsu would be a different sign.",
+          "Hold your tongue where it will make t, then release into te.",
+          "Leave a beat for the closure."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "て",
+        "っ",
+        "き",
+        "つ"
+      ],
+      "target": "きって"
+    },
+    "use": "Tell a partner which card to place by the stamps. Read or write the label and explain where you make the closure.",
+    "model": "きって",
+    "checks": [
+      "I found the stamp label.",
+      "I located the beat before te."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 9,
+    "skill": "write",
+    "title": "Write a long vowel and a small pause",
+    "goal": "Write labels with the correct vowel length and kana size.",
+    "scene": "A display has a family album and a box of stamps. Check your labels before they go on the table.",
+    "words": [
+      {
+        "jp": "おばさん",
+        "reading": "obasan",
+        "en": "aunt",
+        "visual": "●"
+      },
+      {
+        "jp": "おばあさん",
+        "reading": "obaasan",
+        "en": "grandmother",
+        "visual": "●"
+      },
+      {
+        "jp": "きって",
+        "reading": "kitte",
+        "en": "postage stamp",
+        "visual": "〒"
+      }
+    ],
+    "notice": "おばあさん has an extra a. The middle sign in きって takes a beat for the closure before t.",
+    "questions": [
+      {
+        "prompt": "Which label spells grandmother?",
+        "options": [
+          "おばさん",
+          "おばあさん",
+          "おばあさ"
+        ],
+        "answer": 1,
+        "why": [
+          "This names the aunt.",
+          "This includes the extra a and the final n.",
+          "The final n is missing here."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which kana is small in the stamp label?",
+        "options": [
+          "き",
+          "て",
+          "っ"
+        ],
+        "answer": 2,
+        "why": [
+          "This is the first kana.",
+          "This is the last kana.",
+          "The middle kana is the small one."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "お",
+        "ば",
+        "あ",
+        "さ",
+        "ん"
+      ],
+      "target": "おばあさん"
+    },
+    "use": "Write labels for a grandmother and a stamp. Review the long a in one label and the size of the middle sign in the other.",
+    "model": "おばあさん / きって",
+    "checks": [
+      "I kept the extra a.",
+      "I made the closure sign small."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 10,
+    "skill": "speak",
+    "title": "Say the extra beats clearly",
+    "goal": "Say a held vowel and a consonant closure at a steady pace.",
+    "scene": "A partner is sorting labels with the text turned over. Your voice is their only clue.",
+    "words": [
+      {
+        "jp": "きって",
+        "reading": "kitte",
+        "en": "postage stamp",
+        "visual": "〒"
+      },
+      {
+        "jp": "おばあさん",
+        "reading": "obaasan",
+        "en": "grandmother",
+        "visual": "●"
+      }
+    ],
+    "notice": "In きって, tap three times: ki · closure · te. In おばあさん the extra beat keeps the a going aloud.",
+    "questions": [
+      {
+        "prompt": "Which beat plan fits the stamp label?",
+        "options": [
+          "ki-te",
+          "ki-tsu-te",
+          "ki-hold-te"
+        ],
+        "answer": 2,
+        "why": [
+          "This skips the closure beat.",
+          "This inserts a full tsu sound.",
+          "Give the closure beat its own tap."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which word holds the a sound for two beats?",
+        "options": [
+          "おばあさん",
+          "おばさん",
+          "きって"
+        ],
+        "answer": 0,
+        "why": [
+          "The long a distinguishes the grandmother label.",
+          "The aunt label keeps a short.",
+          "The stamp label uses a consonant closure."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "き",
+        "て",
+        "っ",
+        "つ"
+      ],
+      "target": "きって"
+    },
+    "use": "Say the stamp label and then the grandmother label. Note which extra beat keeps the voice sounding.",
+    "model": "きって / おばあさん",
+    "checks": [
+      "I used a beat for the closure.",
+      "I kept the grandmother label’s a going for two beats."
+    ],
+    "minutes": 6
+  },
+  {
+    "id": 11,
+    "skill": "discover",
+    "title": "Two new rows at the lunch counter",
+    "goal": "Meet the k- and s-rows and read two short labels.",
+    "scene": "A lunch counter has a sushi card beside a face drawn for a game. Put a name beside each.",
+    "words": [
+      {
+        "jp": "かお",
+        "reading": "kao",
+        "en": "face",
+        "visual": "◉"
+      },
+      {
+        "jp": "すし",
+        "reading": "sushi",
+        "en": "sushi",
+        "visual": "◇"
+      }
+    ],
+    "notice": "Read the k-row か き く け こ and the s-row さ し す せ そ. In the s-row, し sounds like shi.",
+    "questions": [
+      {
+        "prompt": "Which card belongs with the sushi?",
+        "options": [
+          "かお",
+          "すし",
+          "いえ"
+        ],
+        "answer": 1,
+        "why": [
+          "This names the face drawing.",
+          "Read su followed by shi.",
+          "This names a house."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which kana starts かお?",
+        "options": [
+          "こ",
+          "さ",
+          "か"
+        ],
+        "answer": 2,
+        "why": [
+          "This is ko, with a different vowel.",
+          "This is sa, from the other row.",
+          "Ka and o make up the label."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "し",
+        "す",
+        "か"
+      ],
+      "target": "すし"
+    },
+    "use": "A server wants a label for a small plate of sushi. Give the label and say which sign comes first.",
+    "model": "すし",
+    "checks": [
+      "I chose the food label.",
+      "I started it with su."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 12,
+    "skill": "listen",
+    "title": "Hear a food label and a face label",
+    "goal": "Match two spoken labels to their pictures.",
+    "scene": "You and a friend set out pictures for a game. The caller names one picture at a time.",
+    "words": [
+      {
+        "jp": "かお",
+        "reading": "kao",
+        "en": "face",
+        "visual": "◉"
+      },
+      {
+        "jp": "すし",
+        "reading": "sushi",
+        "en": "sushi",
+        "visual": "◇"
+      }
+    ],
+    "notice": "The label すし starts with su. The face label かお reuses o from the vowel row.",
+    "questions": [
+      {
+        "prompt": "Listen to the first call. Which picture fits?",
+        "options": [
+          "A face",
+          "A house",
+          "Sushi"
+        ],
+        "answer": 2,
+        "why": [
+          "The face label starts with ka.",
+          "The house label begins with i.",
+          "You heard the two sounds for sushi."
+        ],
+        "audio": "すし"
+      },
+      {
+        "prompt": "Listen to the second call. Which picture fits?",
+        "options": [
+          "A face",
+          "Sushi",
+          "An arrow"
+        ],
+        "answer": 0,
+        "why": [
+          "The call starts with ka and ends with o.",
+          "The sushi label starts with su.",
+          "The arrow points up. The label うえ begins with u."
+        ],
+        "audio": "かお"
+      }
+    ],
+    "build": {
+      "pieces": [
+        "お",
+        "す",
+        "か"
+      ],
+      "target": "かお"
+    },
+    "use": "Be the caller and name the face picture. Say it aloud or write kana or romaji.",
+    "model": "かお",
+    "checks": [
+      "I called the face label.",
+      "I kept ka and o in that order."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 13,
+    "skill": "read",
+    "title": "Read a three-kana label",
+    "goal": "Track the three kana in the word for world.",
+    "scene": "A world map needs a label. Follow the signs across the card one at a time.",
+    "words": [
+      {
+        "jp": "かお",
+        "reading": "kao",
+        "en": "face",
+        "visual": "◉"
+      },
+      {
+        "jp": "すし",
+        "reading": "sushi",
+        "en": "sushi",
+        "visual": "◇"
+      },
+      {
+        "jp": "せかい",
+        "reading": "sekai",
+        "en": "world",
+        "visual": "◎"
+      }
+    ],
+    "notice": "Trace せかい from left to right. The first sound is se, the second is ka, and the last is i.",
+    "questions": [
+      {
+        "prompt": "How many beats are in せかい?",
+        "options": [
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 1,
+        "why": [
+          "Tap once for each of the three sounds.",
+          "Se, ka and i give three beats.",
+          "Each written sign in this word gets one beat."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which card belongs under a face drawing?",
+        "options": [
+          "せかい",
+          "すし",
+          "かお"
+        ],
+        "answer": 2,
+        "why": [
+          "せかい means “world” and belongs with the map.",
+          "This belongs at the lunch counter.",
+          "Ka followed by o names the face."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "い",
+        "せ",
+        "か",
+        "さ"
+      ],
+      "target": "せかい"
+    },
+    "use": "Write or read the caption for a world map. Make a note of which sign you read first.",
+    "model": "せかい",
+    "checks": [
+      "I chose the world label.",
+      "I kept all three beats."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 14,
+    "skill": "write",
+    "title": "Make two cards for a picture game",
+    "goal": "Copy two labels using k- and s-row signs.",
+    "scene": "A friend drew a face and a plate of sushi. Give each drawing a card they can read.",
+    "words": [
+      {
+        "jp": "かお",
+        "reading": "kao",
+        "en": "face",
+        "visual": "◉"
+      },
+      {
+        "jp": "すし",
+        "reading": "sushi",
+        "en": "sushi",
+        "visual": "◇"
+      }
+    ],
+    "notice": "Read かお and すし before you write. Say the first kana as you put it on each card.",
+    "questions": [
+      {
+        "prompt": "Which card writes the sushi sounds in order?",
+        "options": [
+          "しす",
+          "すし",
+          "すせ"
+        ],
+        "answer": 1,
+        "why": [
+          "Those kana are in reverse order.",
+          "Su comes first and shi follows.",
+          "The last kana here reads se."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which spelling labels a face?",
+        "options": [
+          "かお",
+          "かう",
+          "こお"
+        ],
+        "answer": 0,
+        "why": [
+          "This uses o after ka.",
+          "This ends with a different vowel sign.",
+          "This starts with ko."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "お",
+        "か",
+        "す"
+      ],
+      "target": "かお"
+    },
+    "use": "Write both cards and add one detail you checked. You can use the kana buttons, type romaji, or write on paper.",
+    "model": "すし / かお",
+    "checks": [
+      "I made a card for each picture.",
+      "I checked which sound came first."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 15,
+    "skill": "speak",
+    "title": "Call out words for two pictures",
+    "goal": "Say labels using the new rows and keep track of each beat.",
+    "scene": "In a picture game, one person calls out the label for sushi or a world map. The other points.",
+    "words": [
+      {
+        "jp": "すし",
+        "reading": "sushi",
+        "en": "sushi",
+        "visual": "◇"
+      },
+      {
+        "jp": "せかい",
+        "reading": "sekai",
+        "en": "world",
+        "visual": "◎"
+      }
+    ],
+    "notice": "Give すし two beats and せかい three. Join the beats into one word at a steady pace.",
+    "questions": [
+      {
+        "prompt": "Which beat sequence calls for the sushi picture?",
+        "options": [
+          "su-shi",
+          "se-ka-i",
+          "shi-su"
+        ],
+        "answer": 0,
+        "why": [
+          "Su is followed by shi.",
+          "Se-ka-i names the world map.",
+          "This reverses the sushi sounds."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "How many beats are in せかい?",
+        "options": [
+          "Two",
+          "Three",
+          "Five"
+        ],
+        "answer": 1,
+        "why": [
+          "Count both consonant-vowel signs and the final vowel.",
+          "The three signs give se, ka, i.",
+          "Each kana contributes one beat here."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "か",
+        "せ",
+        "い",
+        "す"
+      ],
+      "target": "せかい"
+    },
+    "use": "Say the two labels to a partner or as if someone were pointing. Give a short note on which label needed three beats.",
+    "model": "すし / せかい",
+    "checks": [
+      "I said both labels.",
+      "I gave the world label three beats."
+    ],
+    "minutes": 6
+  },
+  {
+    "id": 16,
+    "skill": "discover",
+    "title": "Two creatures from two new rows",
+    "goal": "Meet the t- and n-rows and read a pair of creature labels.",
+    "scene": "A picture shelf will have a cat drawing and an octopus drawing. Both labels end with the same kana.",
+    "words": [
+      {
+        "jp": "ねこ",
+        "reading": "neko",
+        "en": "cat",
+        "visual": "◇"
+      },
+      {
+        "jp": "たこ",
+        "reading": "tako",
+        "en": "octopus",
+        "visual": "◇"
+      }
+    ],
+    "notice": "Read た ち つ て と and な に ぬ ね の in vowel order. The t-row uses chi and tsu.",
+    "questions": [
+      {
+        "prompt": "Which card belongs by the cat drawing?",
+        "options": [
+          "たこ",
+          "ねこ",
+          "なつ"
+        ],
+        "answer": 1,
+        "why": [
+          "This names the octopus.",
+          "Ne followed by ko names the cat.",
+          "This names a season."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which card belongs by the octopus drawing?",
+        "options": [
+          "ねこ",
+          "いえ",
+          "たこ"
+        ],
+        "answer": 2,
+        "why": [
+          "This names the cat.",
+          "This names a building.",
+          "Ta followed by ko names the octopus."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "こ",
+        "ね",
+        "た"
+      ],
+      "target": "ねこ"
+    },
+    "use": "A visitor wants to know what the cat card says. Give the label and identify its first sound.",
+    "model": "ねこ",
+    "checks": [
+      "I chose the cat label.",
+      "I started it with ne."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 17,
+    "skill": "listen",
+    "title": "Listen for the beginning of a label",
+    "goal": "Tell the two creature labels apart when you hear them.",
+    "scene": "A guide calls out one of two drawings. Both names sound alike at the end.",
+    "words": [
+      {
+        "jp": "ねこ",
+        "reading": "neko",
+        "en": "cat",
+        "visual": "◇"
+      },
+      {
+        "jp": "たこ",
+        "reading": "tako",
+        "en": "octopus",
+        "visual": "◇"
+      }
+    ],
+    "notice": "The names ねこ and たこ share ko. Listen for ne or ta before it.",
+    "questions": [
+      {
+        "prompt": "Listen to the first call. Which drawing is it?",
+        "options": [
+          "Octopus",
+          "Cat",
+          "Summer"
+        ],
+        "answer": 1,
+        "why": [
+          "The octopus name starts with ta.",
+          "You heard ne before ko.",
+          "The season label ends with tsu."
+        ],
+        "audio": "ねこ"
+      },
+      {
+        "prompt": "Listen to the second call. Which drawing is it?",
+        "options": [
+          "Octopus",
+          "Cat",
+          "House"
+        ],
+        "answer": 0,
+        "why": [
+          "You heard ta before ko.",
+          "The cat label starts with ne.",
+          "The house label ends with e."
+        ],
+        "audio": "たこ"
+      }
+    ],
+    "build": {
+      "pieces": [
+        "こ",
+        "ね",
+        "た"
+      ],
+      "target": "たこ"
+    },
+    "use": "Tell a partner to pick the octopus drawing. Say the label or write it and describe how you heard the first sound.",
+    "model": "たこ",
+    "checks": [
+      "I named the octopus.",
+      "I checked the first beat."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 18,
+    "skill": "read",
+    "title": "Decode a summer postcard",
+    "goal": "Recognise the tsu sound in a season label.",
+    "scene": "Three labels have been set out beside postcards. Choose the one for a summer scene.",
+    "words": [
+      {
+        "jp": "ねこ",
+        "reading": "neko",
+        "en": "cat",
+        "visual": "◇"
+      },
+      {
+        "jp": "たこ",
+        "reading": "tako",
+        "en": "octopus",
+        "visual": "◇"
+      },
+      {
+        "jp": "なつ",
+        "reading": "natsu",
+        "en": "summer",
+        "visual": "☀"
+      }
+    ],
+    "notice": "In なつ, the first kana gives na. The second gives tsu, a single beat from the t-row.",
+    "questions": [
+      {
+        "prompt": "Which label goes on the summer postcard?",
+        "options": [
+          "ねこ",
+          "たこ",
+          "なつ"
+        ],
+        "answer": 2,
+        "why": [
+          "This names the cat.",
+          "This names the octopus.",
+          "Na and tsu name the season."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Read なつ. Which kana is the last one? You can play the sound to compare.",
+        "options": [
+          "ち",
+          "つ",
+          "て"
+        ],
+        "answer": 1,
+        "why": [
+          "This reads chi.",
+          "You found tsu in the t-row.",
+          "This reads te."
+        ],
+        "audio": "つ",
+        "readingCheck": true
+      }
+    ],
+    "build": {
+      "pieces": [
+        "つ",
+        "な",
+        "ち"
+      ],
+      "target": "なつ"
+    },
+    "use": "Give a friend the summer label for a postcard. Say or write it, and explain which sign gives the last sound.",
+    "model": "なつ",
+    "checks": [
+      "I chose the season label.",
+      "I identified the tsu sign."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 19,
+    "skill": "write",
+    "title": "Write a label for each creature",
+    "goal": "Write labels with the same ending and different beginnings.",
+    "scene": "A display card has two drawings and two blank captions. Make the labels distinct enough to read.",
+    "words": [
+      {
+        "jp": "ねこ",
+        "reading": "neko",
+        "en": "cat",
+        "visual": "◇"
+      },
+      {
+        "jp": "たこ",
+        "reading": "tako",
+        "en": "octopus",
+        "visual": "◇"
+      }
+    ],
+    "notice": "Write ねこ and たこ side by side. Keep the last kana the same in both.",
+    "questions": [
+      {
+        "prompt": "Which word begins with ね?",
+        "options": [
+          "たこ",
+          "なつ",
+          "ねこ"
+        ],
+        "answer": 2,
+        "why": [
+          "This starts with ta.",
+          "This starts with na.",
+          "The cat label starts with ne."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which card goes below the octopus picture?",
+        "options": [
+          "たこ",
+          "ねこ",
+          "なつ"
+        ],
+        "answer": 0,
+        "why": [
+          "Ta comes before ko in the octopus label.",
+          "The cat label begins with ne.",
+          "This card names the season."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "こ",
+        "た",
+        "ね"
+      ],
+      "target": "たこ"
+    },
+    "use": "Make both captions, review them, and note which kana you changed between the two labels.",
+    "model": "ねこ / たこ",
+    "checks": [
+      "I labelled both creatures.",
+      "I checked that the final kana matched."
+    ],
+    "minutes": 5
+  },
+  {
+    "id": 20,
+    "skill": "speak",
+    "title": "Give a short picture tour",
+    "goal": "Say a few labels in a clear order for a listener.",
+    "scene": "A friend has joined you at the picture shelf. Point out a creature, a colour, and a food.",
+    "words": [
+      {
+        "jp": "ねこ",
+        "reading": "neko",
+        "en": "cat",
+        "visual": "◇"
+      },
+      {
+        "jp": "たこ",
+        "reading": "tako",
+        "en": "octopus",
+        "visual": "◇"
+      },
+      {
+        "jp": "あお",
+        "reading": "ao",
+        "en": "blue",
+        "visual": "●"
+      },
+      {
+        "jp": "すし",
+        "reading": "sushi",
+        "en": "sushi",
+        "visual": "◇"
+      }
+    ],
+    "notice": "In ねこ and たこ, change the first beat and keep ko. Choose one of them for your tour.",
+    "questions": [
+      {
+        "prompt": "Which reading labels the cat picture?",
+        "options": [
+          "ta-ko",
+          "ne-ko",
+          "na-tsu"
+        ],
+        "answer": 1,
+        "why": [
+          "This identifies the octopus.",
+          "Ne is the first beat in the cat label.",
+          "This identifies summer."
+        ],
+        "audio": ""
+      },
+      {
+        "prompt": "Which card refers to the blue swatch?",
+        "options": [
+          "あお",
+          "ねこ",
+          "すし"
+        ],
+        "answer": 0,
+        "why": [
+          "This is the colour label from the vowel row.",
+          "This names the cat.",
+          "This names sushi."
+        ],
+        "audio": ""
+      }
+    ],
+    "build": {
+      "pieces": [
+        "こ",
+        "ね",
+        "た"
+      ],
+      "target": "ねこ"
+    },
+    "use": "Say three labels from the shelf. Add a note about one new sound you used and in which label.",
+    "model": "ねこ / あお / すし",
+    "checks": [
+      "I said three labels.",
+      "I identified one sound I practised."
+    ],
+    "minutes": 6
+  }
+]

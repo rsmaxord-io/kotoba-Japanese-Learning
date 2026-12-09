@@ -1,0 +1,45 @@
+@font-face {
+  font-family: Klee;
+  src: url(reader/assets/KleeOne-SemiBold.woff2);
+  font-display: swap;
+}
+
+#kotoba-lookup {
+  --lookup-ink: #32291f;
+  --lookup-indigo: #214d57;
+  --surface: #f7eacb;
+  --soft: #fbf1d7;
+  --tint: #e8e4c9;
+  --line: #bba98e;
+  --muted: #665a48;
+  --jp: Klee, serif;
+  color: var(--lookup-ink);
+  background: var(--surface) url(reader/assets/fibre.webp) center / 440px;
+  border-radius: 3px;
+  box-shadow: 0 24px 64px #23150c66;
+}
+
+#kotoba-lookup::backdrop { background: #23150c99; }
+#kotoba-lookup .lookup-head h2 { font: 600 clamp(24px,4vw,32px)/1.2 Georgia, serif; }
+#kotoba-lookup .lookup-close { border-radius: 3px; }
+#kotoba-lookup .lookup-input-row input { border-color: var(--line); border-radius: 3px; }
+#kotoba-lookup .lookup-directions label { border-radius: 3px; }
+#kotoba-lookup .lookup-directions label:has(input:checked) { border-color: var(--lookup-indigo); }
+#kotoba-lookup .lookup-directions input { accent-color: var(--lookup-indigo); }
+#kotoba-lookup :is(.lookup-submit,.lookup-more) { background: var(--lookup-indigo); border-radius: 3px; }
+#kotoba-lookup :is(.lookup-starters,.lookup-examples,.lookup-empty,.lookup-searching) { border-radius: 3px; }
+#kotoba-lookup :is(button,a,summary,input):focus-visible { outline: 3px solid var(--lookup-indigo); outline-offset: 2px; }
+
+#tools .menu > [data-room-lookup] {
+  min-height: 44px;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  text-align: start;
+}
+
+.dictionary-return { display:flex;align-items:center;justify-content:space-between;gap:.75rem;border-bottom:1px solid var(--line); }
+.dictionary-return .room-brand { font:600 24px Georgia,serif; }
+.dictionary-return :is(a,button) { display:inline-flex;align-items:center;min-height:44px;color:inherit;background:none;border:0; }
+.dictionary-return button { font:15px system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px; }
+#kotoba-lookup .lookup-close[hidden] { display:none; }

@@ -1,0 +1,47 @@
+/* Exercise-specific layout inside the shared Collector’s Room reader. */
+#leaf :is(h1, h2)[tabindex="-1"]:focus { outline: none; }
+.review-words {
+  display: flex;
+  gap: clamp(16px, 5vw, 64px);
+  flex-wrap: wrap;
+  margin: 6px 0 20px;
+}
+.label-reading { display: inline-grid; vertical-align: middle; }
+.review-words .gloss { display: block; margin-top: 5px; }
+.question-place {
+  margin: 0 0 16px;
+  padding-block: 9px;
+  border-block: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
+.question-title { max-width: 34ch; text-wrap: balance; }
+.target { font: 600 clamp(42px, 4.5vw, 65px)/1.3 Klee, serif; margin: 10px 0 18px; }
+.answers { max-width: 36rem; }
+.workspace .answer[lang="ja"] { font: 600 28px/1.35 Klee, serif; }
+.workspace .foundation-option [lang="ja"] { font: 600 28px/1.5 Klee, serif; }
+.workspace select, .workspace input {
+  color: var(--ink);
+  background: #fffae885;
+  border: 1px solid var(--line);
+  font: inherit;
+  border-radius: 2px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 6px 10px;
+}
+.workspace label { display: block; margin-block: 10px; }
+.workspace select { display: block; }
+#response input { display: block; width: min(100%, 30em); margin-bottom: 12px; }
+#item-message:empty, #save-status:empty { display: none; }
+.feedback p { max-width: 58ch; }
+.feedback button { margin-top: 6px; }
+.stage-actions a { display: inline-flex; align-items: center; min-height: 44px; }
+.practice-mode { margin-block-start: 1rem; padding-block-start: .65rem; border-top: 1px solid var(--line); }
+.practice-mode p { max-width: 57ch; }
+.practice-mode [hidden] { display: none; }
+
+.practice-mode { margin-block: 1rem; padding-block: .65rem; border-bottom: 1px solid var(--line); }
+.practice-mode p { margin-block: .45rem; }
+.practice-mode .stage-actions { margin-block: .8rem .3rem; }
+#leaf summary { min-height: 44px; padding-block: 10px; cursor: pointer; }

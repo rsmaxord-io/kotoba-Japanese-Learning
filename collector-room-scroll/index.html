@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-room-dictionary>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#34241c" />
+    <title>Kotoba — The Collector’s Room</title>
+    <link rel="preload" href="../collector-room-study/assets/room.webp" as="image" />
+    <link rel="stylesheet" href="../collector-room-study/room.css" />
+    <link rel="stylesheet" href="../collector-room-revision/table.css" />
+    <link rel="stylesheet" href="../collector-room-fidelity/fidelity.css" />
+    <link rel="stylesheet" href="../collector-room-light/light.css" />
+    <link rel="stylesheet" href="site-nav.css"><script defer src="site-nav.js"></script>
+    <script defer src="candidate/course-data/curriculum.js"></script>
+    <script src="restoration.js"></script>
+    <script defer src="n1/unit-91.js"></script><script defer src="n1/units-92-110.js"></script><script defer src="catalog.js"></script><script defer src="foundation.js"></script>
+    <script defer src="../learner-core.js"></script>
+    <script defer src="candidate/course-core.js"></script>
+    <link rel="stylesheet" href="../lookup.css" />
+    <link rel="stylesheet" href="room-lookup.css" />
+    <script defer src="candidate/audio-player.js"></script>
+    <script defer src="../lookup.js?v=gate6"></script>
+    <script defer src="paths.js"></script>
+    <script type="module" src="table.js"></script>
+  <link rel="stylesheet" href="restoration.css"><link rel="stylesheet" href="collection.css"><script defer src="tool-desk.js"></script><script defer referrerpolicy="no-referrer" src="../feedback/entry.js"></script></head>
+  <body data-phase="shelf">
+    <a class="skip" href="#start">Skip to lesson</a>
+    <main id="room" aria-label="The Collector’s Room">
+      <div id="pan">
+        <div id="architecture">
+          <div id="scenery"></div>
+          <div id="shelfBoxes" aria-label="Level boxes"></div>
+        </div>
+      </div>
+
+      <header data-room-header><a class="brand" href="./">Kotoba</a></header>
+      <section id="home" aria-labelledby="home-title">
+        <h1 id="home-title">The Collector’s Room</h1>
+        <p class="home-deck">Learn Japanese, one scroll at a time.</p>
+        <div class="entry">
+          <a id="start" class="light-button" href="course.html?sandbox=1#lesson-1">Start my first lesson</a>
+        </div>
+        <a id="due-review" href="reference.html?sandbox=1#review" hidden></a>
+        <a id="earlier-progress" href="../course.html" data-local-scope hidden></a>
+      </section>
+      <div id="levelStops" aria-label="Pan to a box"></div>
+      <div id="exposure" aria-hidden="true" hidden></div>
+      <div id="opening" hidden><button id="skipCase" type="button">Skip opening</button></div>
+      <section id="table" aria-label="Scroll collection" hidden>
+        <div id="station" aria-hidden="true"></div>
+        <nav class="table-nav" aria-label="Collection navigation">
+          <button id="back" type="button">‹ All levels</button>
+          <span id="collectionName">Foundation</span>
+          <details id="collectionLedger"><summary aria-label="Completion counts for all six levels"><span id="currentCount"></span><span class="count-verb"> complete</span></summary><dl aria-label="Completed scrolls per level"></dl></details>
+          <button id="replay" type="button">View case</button>
+        </nav>
+        <div id="inspection">
+          <div id="specimen" aria-hidden="true"></div>
+          <section id="legend" aria-labelledby="word">
+            <div class="description"><p id="folio"></p>
+            <h2 id="word" lang="en"></h2>
+            <p id="lessonTitle"></p>
+            <div class="word-sample"><span id="reading"></span><span id="meaning"></span></div>
+            <p id="unitTitle"></p>
+            </div><div class="action-row"><a id="study" href="course.html?sandbox=1#lesson-1">Start lesson</a>
+              <button id="restow" hidden type="button">Return scroll</button></div>
+            <span id="lessonStatus"></span>
+            <a id="level-final" hidden href="final-review.html?band=Foundation&amp;sandbox=1">Foundation Final Review</a>
+          </section>
+        </div>
+        <div id="railControls">
+          <label class="select-unit"><span class="sr">Jump to unit</span><select id="jumpUnit"></select></label>
+          <div class="rail-location"><span id="range"></span><button id="previous" aria-label="Inspect previous scroll">‹</button><button id="next" aria-label="Inspect next scroll">›</button></div>
+        </div>
+        <div id="rail" role="region" aria-label="Scrollable lesson collection" tabindex="-1"><div id="slots"></div></div>
+        <div id="railFooter"><span id="railHint"></span><span id="hoverLabel"></span></div>
+      </section>
+      <div id="objects" aria-hidden="true" hidden></div>
+      <span class="sr" id="announcement" aria-live="polite"></span>
+      <dialog id="finder">
+        <form method="dialog" class="find-head">
+          <h2>Find a lesson</h2>
+          <button aria-label="Close lesson finder">×</button>
+        </form>
+        <label for="query">Scroll number, lesson ID, title or word</label
+        ><input
+          type="search"
+          id="query"
+          autocomplete="off"
+          placeholder="e.g. 12, id 51, vowels, or あお"
+        />
+        <div class="filters">
+          <label>Unit<select id="unitFilter"></select></label
+          ><label
+            >Progress<select id="progressFilter">
+              <option>All lessons</option>
+              <option>Recommended next</option>
+              <option>In progress</option>
+              <option>Completed</option>
+              <option>Review due</option>
+              <option>Not started</option>
+            </select></label
+          >
+        </div>
+        <p id="resultsCount" role="status"></p>
+        <ol id="results"></ol>
+      </dialog>
+      <noscript
+        ><p class="fallback">
+          The room needs JavaScript.
+          <a href="course.html?sandbox=1#lesson-1"
+            >Open the Foundation course</a
+          >
+        </p></noscript
+      >
+    </main>
+    <audio
+      preload="none"
+      id="ambience"
+      loop
+      src="../scroll-room/assets/study-music.m4a"
+    ></audio>
+  </body>
+</html>

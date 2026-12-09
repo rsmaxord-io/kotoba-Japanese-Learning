@@ -1,0 +1,311 @@
+/* Course-specific controls and the transition from the collection. */
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: clamp(9px,1.3vw,23px);
+  border-block: 1px solid #a88f6775;
+  margin: 0 0 22px;
+}
+
+.steps button {
+  padding: 8px 0;
+  min-height: 44px;
+  font-weight: 550;
+  font-size: 14px;
+  border: 0;
+  background: none;
+  color: #6d6354;
+}
+
+.steps button:disabled {
+  color: #706853;
+  font-weight: 400;
+}
+
+.steps button[aria-current] {
+  color: var(--indigo);
+  box-shadow: inset 0 -2px var(--indigo);
+}
+
+.listen-heading {
+  line-height: 1.4;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--indigo);
+  margin: 23px 0 0;
+}
+
+.first-words {
+  margin: 3px 0 14px;
+}
+
+.spoken-word {
+  width: 100%;
+  display: grid;
+  align-items: center;
+  grid-template-columns:  minmax(4.8em, .9fr) 1.35fr 32px;
+  grid-template-rows: auto auto;
+  border: 0;
+  border-bottom: 1px solid #b39c745c;
+  background: none;
+  text-align: left;
+  padding: 6px 4px 7px;
+  column-gap: 12px;
+}
+
+.listen-mark {
+  font-size: 22px;
+  color: var(--indigo);
+  grid-column: 3;
+  grid-row: 1/3;
+}
+
+.spoken-word:hover,.spoken-word[aria-busy] {
+  background: #9f976522;
+  color: var(--indigo);
+}
+
+.unrolling .sheet {
+  clip-path: inset(-1% -2% -5% calc(var(--wound)*100%));
+  will-change: clip-path;
+}
+
+#handling {
+  position: fixed;
+  z-index: 4;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+
+.roll-label {
+  position: absolute;
+  left: 9%;
+  top: 42%;
+  width: 32%;
+  overflow: hidden;
+  white-space: nowrap;
+  font: clamp(10px,2vw,27px) Klee,serif;
+}
+
+.unrolling .batten {
+  opacity: calc(1 - var(--wound));
+}
+
+#skipUnroll {
+  position: fixed;
+  bottom: 13px;
+  right: 5%;
+  z-index: 6;
+  border: 1px solid #aa977a;
+  background: #fff1d8;
+  padding: 9px 18px;
+  min-height: 44px;
+}
+
+.workspace .spoken-word {
+  border: 0;
+  border-bottom: 1px solid #b39c745c;
+  background: none;
+  padding: 6px 4px 7px;
+}
+
+.workspace .spoken-word:focus-visible,.workspace .spoken-word:hover {
+  background: #839c8522;
+}
+
+.eyebrow,.stamp {
+  color: #725139;
+  font-size: 12px;
+}
+
+.audio-bar button[data-audio],button[data-audio] {
+  color: var(--indigo);
+}
+
+.audio-bar [data-action=slow] {
+  border: 0;
+  border-bottom: 1px solid #b29d79;
+  font-size: 13px;
+  background: none;
+}
+
+.workspace .foundation-kana-chart {
+  font-size: 30px;
+}
+
+.form-label,.checks label {
+  display: block;
+  margin: 14px 0;
+}
+
+.checks input {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  accent-color: var(--indigo);
+}
+
+.tokens button {
+  font-size: 18px;
+  min-width: 44px;
+}
+
+.vocab button {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.answers .retry {
+  border-color: #996044;
+}
+
+.starter-words {
+  display: grid;
+}
+
+.starter-word,.starter-card,.example {
+  padding: 13px 0;
+  border-bottom: 1px solid #b29c796b;
+}
+
+.starter-words article {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 40px auto 1fr;
+  gap: 6px 12px;
+}
+
+.starter-words article>b {
+  font: 28px Klee,serif;
+}
+
+.starter-words .audio-bar {
+  grid-column: 2/-1;
+  margin: 0;
+}
+
+.word-visual svg {
+  max-width: 35px;
+  max-height: 35px;
+}
+
+.starter-words svg {
+  width: 34px;
+  height: 34px;
+}
+
+.starter-plan {
+  display: grid;
+  gap: 4px;
+}
+
+.passage {
+  padding: 6px 0;
+}
+
+.completion .hero-actions a {
+  padding: 10px 0;
+  margin-right: 12px;
+}
+
+.course-storage-warning,.toast {
+  padding: 12px 18px;
+  background: #fff0ce;
+  color: #653c24;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.audio-status.sr-only {
+  display: block;
+}
+
+#lesson-title:focus, .workspace h2[tabindex="-1"]:focus { outline: none; }
+.steps button { min-width: 44px; }
+.workspace button.answer { display: block; width: 100%; text-align: left; margin-block: 5px; }
+.skill-badges { display: flex; flex-wrap: wrap; gap: 5px 16px; color: var(--muted); font-size: 14px; }
+.preparing-paper .mounting { visibility: hidden; }
+.desk-nav { opacity: var(--desk-caption, 1); }
+.starter-visual { color: #37576a; }
+.starter-visual:has(circle:only-child) { color: #275b9a; }
+.recorder button + button, .lesson351-rounds button + button { margin-left: 5px; }
+
+@media (max-width: 680px) {
+  .steps { column-gap: 13px; margin-bottom: 12px; }
+  .steps button { font-size: 12px; }
+  .listen-heading { margin: 12px 0 0; }
+  .spoken-word, .workspace .spoken-word { padding: 4px 0; }
+}
+@media (max-width: 360px) {
+  .steps { column-gap: 4px; justify-content: space-between; }
+}
+.workspace .meta { display: flex; flex-wrap: wrap; gap: .25em 1em; }
+
+html:lang(ja) #lesson-title,
+html:lang(ja) .workspace h2 {
+  word-break: auto-phrase;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+html:lang(ja) .vocab button { flex-wrap: wrap; }
+
+.completion .hero-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+  max-width: 34rem;
+}
+.completion .hero-actions a {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.completion .hero-actions a:not([data-completion-review]) {
+  box-sizing: border-box;
+  min-height: 50px;
+  padding: 10px 14px;
+  border: 1px solid #695338;
+  background: #f1e2c5;
+  color: #392c20;
+  text-decoration: none;
+}
+.completion .hero-actions a.primary {
+  background: #214d57;
+  border-color: #214d57;
+  color: #fff8e9;
+}
+.completion .hero-actions a[data-completion-review] {
+  grid-column: 1 / -1;
+  justify-self: start;
+  min-height: 44px;
+  padding: 0;
+  color: #514538;
+  text-decoration: underline;
+}
+.completion .hero-actions a:focus-visible {
+  outline: 3px solid #214d57;
+  outline-offset: 2px;
+}
+@media (max-width: 600px) {
+  .completion .hero-actions { grid-template-columns: 1fr; }
+}
+
+@media (min-width: 1024px) {
+  .workspace:has(.completion) + .lesson-tools,
+  .inscribed:has(.completion) > .save-note { margin-top: 4px; }
+}

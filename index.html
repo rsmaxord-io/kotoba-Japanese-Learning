@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kotoba — The Collector’s Room</title>
+  <link rel="canonical" href="collector-room-scroll/">
+  <script>
+    // Old lesson bookmarks retain the storage namespace of the original course.
+    const hash = location.hash;
+    const query = new URLSearchParams(location.search);
+    const room = new URL('collector-room-scroll/', location.href);
+    room.search = query.toString();
+    if (/^#lesson-\d+$/.test(hash)) {
+      const reader = query.get('sandbox') === '1' ? new URL('course.html', room) : new URL('course.html', location.href);
+      reader.search = room.search;
+      reader.hash = hash;
+      location.replace(reader);
+    } else {
+      const band = /^#band-(Foundation|N[1-5])$/.exec(hash);
+      if (band) room.searchParams.set('band', band[1]);
+      if (hash === '#review') {
+        room.pathname += 'reference.html';
+        room.hash = hash;
+      }
+      location.replace(room);
+    }
+  </script>
+</head>
+<body><main><a href="collector-room-scroll/">Enter the Collector’s Room</a></main></body>
+</html>

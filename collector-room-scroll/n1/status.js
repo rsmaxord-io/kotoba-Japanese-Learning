@@ -1,0 +1,28 @@
+// Status messages emitted asynchronously by the pinned course engine.
+KotobaN1.status = {
+  'Latest changes are in this tab only.':'最新の変更は、このタブにだけ保持されています。',
+  'Saving your latest changes…':'変更を保存しています。',
+  'Drafts are saved locally.':'入力内容はこのブラウザーに保存されます。',
+  'LESSON COMPLETE · NOT SAVED TO THIS BROWSER':'学習完了・保存待ち',
+  'LESSON COMPLETE · SAVING PROGRESS…':'学習完了・保存中',
+  'LESSON COMPLETE · PROGRESS SAVED':'学習完了・保存済み',
+  'Retry saving':'もう一度保存する',
+  'Download original progress':'元の学習記録を保存',
+  'Speaking practice stopped for dictionary lookup.':'辞書を開いたため、発話練習を止めました。',
+  'Stop your recording before playing the model.':'見本を聞く前に録音を止めてください。',
+  'Playing synthesized standard Japanese':'音声を再生しています。',
+  'Replay whenever you like.':'もう一度聞けます。',
+  'Audio unavailable. Open the transcript to continue.':'音声を再生できません。会話文を開いて続けられます。',
+  'Tap Listen again, or use the transcript.':'もう一度再生するか、会話文を開いてください。',
+  'No Japanese voice is available. Use the transcript.':'日本語の音声を利用できません。文字で確認してください。',
+  'System Japanese voice · synthesized fallback':'端末の日本語音声で再生しています。',
+  'Ready to listen':'再生できます。',
+  'Audio unavailable. Use the transcript.':'音声を利用できません。文字で確認してください。',
+  'Stop your recording or practice timer before changing steps.':'次に進む前に、録音または計時を止めてください。',
+  'Practice stopped after eight minutes. You can start another attempt.':'8分経過したため練習を止めました。もう一度練習できます。',
+  'Waiting for microphone permission.':'マイクの許可を待っています。',
+  'Recording is unavailable here. You can still practise aloud and use the reflection field.':'録音を利用できません。声に出して練習し、振り返りを記入できます。',
+  'Microphone access was not available. You can practise aloud without recording.':'マイクを利用できません。録音せずに練習できます。',
+  'Microphone request cancelled here. Any later permission result will be discarded.':'マイクの要求を取り消しました。',
+  'Stop the recording first.':'先に録音を止めてください。'
+};

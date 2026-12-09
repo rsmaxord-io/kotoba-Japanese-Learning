@@ -1,0 +1,10 @@
+#chapter nav,#chapter .chapter-actions {display:flex;gap:.3rem 1.1rem;flex-wrap:wrap}
+#chapter a,#chapter summary {display:inline-flex;align-items:center;min-height:44px}
+#chapter summary {cursor:pointer;text-decoration:underline}
+#chapter .kana-row {display:flex;flex-wrap:wrap;gap:.6em;margin:.5em 0}
+#chapter .sample {display:inline-grid;gap:.15em}
+#chapter .sample [lang=ja] {font:28px/1.35 Klee,serif}
+#chapter fieldset {border:0;border-bottom:1px solid var(--line);padding:.6rem 0;margin:0 0 1rem}
+#chapter legend {font-size:1.15rem}
+#chapter label {display:inline-flex;align-items:center;gap:.3em;min-height:44px;margin-right:1rem}
+#chapter :is(h1,h2) {scroll-margin-top:1rem}

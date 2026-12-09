@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page unavailable · Kotoba</title>
+  <style>
+    html { background:#f2e8d4; color:#34271f; font:18px/1.6 Georgia,serif }
+    main { max-width:34rem; margin:15vh auto; padding:1.5rem }
+    h1 { font-size:2rem; line-height:1.2 }
+    a { color:#214d57; display:inline-flex; align-items:center; min-height:44px }
+  </style>
+<link rel="stylesheet" href="collector-room-scroll/site-nav.css"><script defer src="collector-room-scroll/site-nav.js"></script></head>
+<body><main>
+  <h1>This page isn’t here.</h1>
+  <p>You can find your lesson in the Collector’s Room.</p>
+  <a id="collection" href="/kotoba-Japanese-Learning/collector-room-scroll/">Return to collection</a>
+</main>
+<script>
+  const base = location.pathname.startsWith('/kotoba-Japanese-Learning/') ? '/kotoba-Japanese-Learning/' : '/';
+  document.getElementById('collection').href = base + 'collector-room-scroll/?sandbox=1';
+</script>
+</body>
+</html>
